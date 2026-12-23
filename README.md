@@ -40,7 +40,7 @@
   10. That should work then
 
 *Credits and thanks*
-  - Pixabay for music and sounds
+  - Pixabay for music and sounds (mondamusic, freesound community, Serhii_Kliets, and DRAGON-STUDIO)
   - Friends, family and school teachers for helping out with some bugs
   - YouTube Godot tutorials for helping me learn
  
